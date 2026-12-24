@@ -1,0 +1,5 @@
+dist/
+.env*
+*.log
+*.xpi
+node_modules/
