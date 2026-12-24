@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "ScholarLens",
-  "version": "3.7.0",
+  "version": "3.7.1",
   "description": "学术翻译、公式解释、选段分析与 Better Notes 笔记",
   "applications": {
     "zotero": {
