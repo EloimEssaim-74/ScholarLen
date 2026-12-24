@@ -1,0 +1,21 @@
+<div xmlns="http://www.w3.org/1999/xhtml" id="sl-config" class="main-section" style="display:grid;gap:12px;max-width:620px">
+  <p>选择翻译服务和输出语言。保存后，直译、公式解释和论文分析都会沿用这些设置。</p>
+  <label>API 来源
+    <select id="sl-source"><option>DeepSeek</option><option>OpenAI</option><option>自定义</option></select>
+  </label>
+  <label>完整 HTTPS 地址（兼容流式 Chat Completions）
+    <input style="width:96%" id="sl-endpoint" type="url" placeholder="https://example.org/v1/chat/completions"/>
+  </label>
+  <label>模型 ID <input id="sl-model" size="32"/></label>
+  <label>目标语言
+    <select id="sl-language">
+      <option>简体中文</option><option>繁體中文</option><option>English</option><option>日本語</option>
+      <option>한국어</option><option>Deutsch</option><option>Français</option><option>Español</option><option>自定义</option>
+    </select>
+    <input id="sl-custom" placeholder="语言名称，如 Português"/>
+  </label>
+  <label>API Key <input id="sl-key" type="password" autocomplete="off" size="36"/></label>
+  <small>请核对地址。选文和匹配术语会发给该服务，可能产生费用。地址中请勿填写密钥。更换地址会关闭自动发送。外部 Translate 独立配置。</small>
+  <button type="button" id="sl-save">保存设置并加密记住密钥</button>
+  <div id="sl-status" role="status"></div>
+</div>
